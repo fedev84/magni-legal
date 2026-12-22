@@ -1,0 +1,74 @@
+/* La política de privacidad de Magni. Página simple, legible en el teléfono, en claro y en oscuro. */
+:root {
+  color-scheme: light dark;
+  --ink: #0b0f14;
+  --soft: #4a5563;
+  --page: #ffffff;
+  --line: #d5dbe3;
+  --accent: #1f6fb2;
+  --mark: #fff1a8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #eef2f6;
+    --soft: #a9b4c2;
+    --page: #0b0f14;
+    --line: #2a3440;
+    --accent: #6cb4ee;
+    --mark: #5a4a00;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 18px/1.55 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+h1 {
+  font-size: 2rem;
+  line-height: 1.15;
+  margin: 0 0 0.5rem;
+}
+h2 {
+  font-size: 1.35rem;
+  line-height: 1.25;
+  margin: 2.25rem 0 0.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+h3 {
+  font-size: 1.1rem;
+  margin: 1.5rem 0 0.25rem;
+}
+p,
+li {
+  margin: 0.5rem 0;
+}
+ul {
+  padding-left: 1.25rem;
+}
+a {
+  color: var(--accent);
+}
+.soft {
+  color: var(--soft);
+}
+nav.languages {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+/* Lo que falta completar antes de publicar. */
+mark {
+  background: var(--mark);
+  color: inherit;
+  padding: 0 0.2em;
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Magni · Privacidad / Privacy / Privacidade</title>
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      // Lleva al idioma del navegador; sin JavaScript quedan los tres links.
+      const lang = (navigator.language || 'es').slice(0, 2)
+      location.replace((['es', 'en', 'pt'].includes(lang) ? lang : 'es') + '/')
+    </script>
+  </head>
+  <body>
+    <main>
+      <h1>Magni</h1>
+      <ul>
+        <li><a href="es/" hreflang="es" lang="es">Política de privacidad</a></li>
+        <li><a href="en/" hreflang="en" lang="en">Privacy policy</a></li>
+        <li><a href="pt/" hreflang="pt" lang="pt">Política de privacidade</a></li>
+      </ul>
+    </main>
+  </body>
+</html>
